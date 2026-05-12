@@ -5,13 +5,10 @@
 <script>
   import * as THREE from 'three';
   import { OrbitControls } from 'three/examples/jsm/controls/OrbitControls.js';
-
   let container, scene, camera, renderer;
   let controls;
   let cactus, cactus2;
-
   let isMobile = /(Android|iPhone|iOS|iPod|iPad)/i.test(navigator.userAgent);
-
   let mouseX = 0;
   let mouseY = 0;
   let time = new THREE.Clock();
@@ -22,7 +19,6 @@
   function init() {
     container = document.querySelector('#scene-container');
     scene = new THREE.Scene();
-
     createCamera();
     createControls();
     createLight();
