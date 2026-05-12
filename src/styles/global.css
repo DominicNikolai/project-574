@@ -1,0 +1,22 @@
+@import url('https://fonts.googleapis.com/css?family=Ovo&text=cCdehmnoprsty&display=swap');
+
+body {
+  width: 100vw;
+  height: 100vh;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  font-family: 'Ovo', Arial;
+  font-size: 16px;
+  background: rgb(255, 255, 255);
+  background: radial-gradient(
+    circle,
+    rgba(255, 255, 255, 1) 0%,
+    rgba(162, 145, 134, 1) 100%
+  );
+}
+
+#scene-container {
+  width: 100%;
+  height: 100%;
+}
