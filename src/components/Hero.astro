@@ -24,7 +24,6 @@
     createLight();
     createRenderer();
     createCactus();
-
     window.addEventListener('resize', onWindowResize, false);
     document.addEventListener('mousemove', onMouseMove, false);
   }
@@ -39,7 +38,6 @@
     camera.aspect = window.innerWidth / window.innerHeight;
     camera.position.set(0, 0, 15);
     const cameraZ = 15;
-
     if (camera.aspect < 1 && camera.aspect > 0.75) {
       camera.position.set(0, 0, cameraZ * 1.5);
     } else if (camera.aspect < 0.75) {
